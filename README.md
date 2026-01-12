@@ -1,0 +1,1 @@
+Dataset ini mencakup Kode Wilayah (Prefix) huruf pertama/kedua plat nomor. Untuk mengetahui Kota/Kabupaten spesifik (misal: membedakan Plat B Jakarta Barat vs Jakarta Selatan), diperlukan pengecekan Huruf Belakang (Suffix) yang datanya sangat dinamis dan kompleks. Dataset ini berfokus pada Kode Wilayah Utama.
