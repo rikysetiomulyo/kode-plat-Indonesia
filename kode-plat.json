@@ -1,0 +1,287 @@
+[
+  {
+    "code": "BL",
+    "region": "Aceh",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BB",
+    "region": "Sumatera Utara (Bagian Barat)",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BK",
+    "region": "Sumatera Utara (Bagian Timur/Medan)",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BA",
+    "region": "Sumatera Barat",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BM",
+    "region": "Riau",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BP",
+    "region": "Kepulauan Riau",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BG",
+    "region": "Sumatera Selatan",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BN",
+    "region": "Bangka Belitung",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BE",
+    "region": "Lampung",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BD",
+    "region": "Bengkulu",
+    "island": "Sumatera"
+  },
+  {
+    "code": "BH",
+    "region": "Jambi",
+    "island": "Sumatera"
+  },
+  {
+    "code": "A",
+    "region": "Banten",
+    "island": "Jawa"
+  },
+  {
+    "code": "B",
+    "region": "DKI Jakarta, Depok, Bekasi",
+    "island": "Jawa"
+  },
+  {
+    "code": "D",
+    "region": "Bandung, Cimahi",
+    "island": "Jawa"
+  },
+  {
+    "code": "E",
+    "region": "Cirebon, Indramayu, Majalengka, Kuningan",
+    "island": "Jawa"
+  },
+  {
+    "code": "F",
+    "region": "Bogor, Cianjur, Sukabumi",
+    "island": "Jawa"
+  },
+  {
+    "code": "T",
+    "region": "Karawang, Purwakarta, Subang",
+    "island": "Jawa"
+  },
+  {
+    "code": "Z",
+    "region": "Garut, Tasikmalaya, Sumedang, Ciamis",
+    "island": "Jawa"
+  },
+  {
+    "code": "G",
+    "region": "Pekalongan, Brebes, Tegal",
+    "island": "Jawa"
+  },
+  {
+    "code": "H",
+    "region": "Semarang, Salatiga, Kendal, Demak",
+    "island": "Jawa"
+  },
+  {
+    "code": "K",
+    "region": "Pati, Kudus, Jepara, Rembang",
+    "island": "Jawa"
+  },
+  {
+    "code": "R",
+    "region": "Banyumas, Cilacap, Purbalingga",
+    "island": "Jawa"
+  },
+  {
+    "code": "AA",
+    "region": "Magelang, Purworejo, Kebumen, Temanggung",
+    "island": "Jawa"
+  },
+  {
+    "code": "AD",
+    "region": "Surakarta (Solo), Sukoharjo, Klaten",
+    "island": "Jawa"
+  },
+  {
+    "code": "AB",
+    "region": "DI Yogyakarta",
+    "island": "Jawa"
+  },
+  {
+    "code": "L",
+    "region": "Surabaya",
+    "island": "Jawa"
+  },
+  {
+    "code": "M",
+    "region": "Madura",
+    "island": "Jawa"
+  },
+  {
+    "code": "N",
+    "region": "Malang, Probolinggo, Pasuruan, Lumajang",
+    "island": "Jawa"
+  },
+  {
+    "code": "P",
+    "region": "Besuki, Bondowoso, Situbondo, Jember",
+    "island": "Jawa"
+  },
+  {
+    "code": "S",
+    "region": "Bojonegoro, Mojokerto, Tuban, Lamongan",
+    "island": "Jawa"
+  },
+  {
+    "code": "W",
+    "region": "Sidoarjo, Gresik",
+    "island": "Jawa"
+  },
+  {
+    "code": "AE",
+    "region": "Madiun, Ngawi, Magetan, Ponorogo",
+    "island": "Jawa"
+  },
+  {
+    "code": "AG",
+    "region": "Kediri, Blitar, Tulungagung, Nganjuk",
+    "island": "Jawa"
+  },
+  {
+    "code": "DK",
+    "region": "Bali",
+    "island": "Bali & Nusa Tenggara"
+  },
+  {
+    "code": "DR",
+    "region": "Lombok, Mataram",
+    "island": "Bali & Nusa Tenggara"
+  },
+  {
+    "code": "EA",
+    "region": "Sumbawa",
+    "island": "Bali & Nusa Tenggara"
+  },
+  {
+    "code": "DH",
+    "region": "Timor, Kupang",
+    "island": "Bali & Nusa Tenggara"
+  },
+  {
+    "code": "EB",
+    "region": "Flores",
+    "island": "Bali & Nusa Tenggara"
+  },
+  {
+    "code": "ED",
+    "region": "Sumba",
+    "island": "Bali & Nusa Tenggara"
+  },
+  {
+    "code": "KB",
+    "region": "Kalimantan Barat",
+    "island": "Kalimantan"
+  },
+  {
+    "code": "DA",
+    "region": "Kalimantan Selatan",
+    "island": "Kalimantan"
+  },
+  {
+    "code": "KH",
+    "region": "Kalimantan Tengah",
+    "island": "Kalimantan"
+  },
+  {
+    "code": "KT",
+    "region": "Kalimantan Timur",
+    "island": "Kalimantan"
+  },
+  {
+    "code": "KU",
+    "region": "Kalimantan Utara",
+    "island": "Kalimantan"
+  },
+  {
+    "code": "DB",
+    "region": "Sulawesi Utara (Manado)",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DL",
+    "region": "Sangihe, Talaud",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DM",
+    "region": "Gorontalo",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DN",
+    "region": "Sulawesi Tengah (Palu)",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DT",
+    "region": "Sulawesi Tenggara",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DD",
+    "region": "Sulawesi Selatan (Makassar)",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DP",
+    "region": "Sulawesi Selatan (Parepare)",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DW",
+    "region": "Sulawesi Selatan (Bone)",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DC",
+    "region": "Sulawesi Barat",
+    "island": "Sulawesi"
+  },
+  {
+    "code": "DE",
+    "region": "Maluku",
+    "island": "Maluku & Papua"
+  },
+  {
+    "code": "DG",
+    "region": "Maluku Utara",
+    "island": "Maluku & Papua"
+  },
+  {
+    "code": "PA",
+    "region": "Papua",
+    "island": "Maluku & Papua"
+  },
+  {
+    "code": "PB",
+    "region": "Papua Barat",
+    "island": "Maluku & Papua"
+  }
+    ]
