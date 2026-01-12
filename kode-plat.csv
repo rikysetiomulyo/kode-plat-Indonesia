@@ -1,0 +1,58 @@
+code,region,island
+BL,Aceh,Sumatera
+BB,Sumatera Utara (Bagian Barat),Sumatera
+BK,Sumatera Utara (Bagian Timur/Medan),Sumatera
+BA,Sumatera Barat,Sumatera
+BM,Riau,Sumatera
+BP,Kepulauan Riau,Sumatera
+BG,Sumatera Selatan,Sumatera
+BN,Bangka Belitung,Sumatera
+BE,Lampung,Sumatera
+BD,Bengkulu,Sumatera
+BH,Jambi,Sumatera
+A,Banten,Jawa
+B,"DKI Jakarta, Depok, Bekasi",Jawa
+D,"Bandung, Cimahi",Jawa
+E,"Cirebon, Indramayu, Majalengka, Kuningan",Jawa
+F,"Bogor, Cianjur, Sukabumi",Jawa
+T,"Karawang, Purwakarta, Subang",Jawa
+Z,"Garut, Tasikmalaya, Sumedang, Ciamis",Jawa
+G,"Pekalongan, Brebes, Tegal",Jawa
+H,"Semarang, Salatiga, Kendal, Demak",Jawa
+K,"Pati, Kudus, Jepara, Rembang",Jawa
+R,"Banyumas, Cilacap, Purbalingga",Jawa
+AA,"Magelang, Purworejo, Kebumen, Temanggung",Jawa
+AD,"Surakarta (Solo), Sukoharjo, Klaten",Jawa
+AB,DI Yogyakarta,Jawa
+L,Surabaya,Jawa
+M,Madura,Jawa
+N,"Malang, Probolinggo, Pasuruan, Lumajang",Jawa
+P,"Besuki, Bondowoso, Situbondo, Jember",Jawa
+S,"Bojonegoro, Mojokerto, Tuban, Lamongan",Jawa
+W,"Sidoarjo, Gresik",Jawa
+AE,"Madiun, Ngawi, Magetan, Ponorogo",Jawa
+AG,"Kediri, Blitar, Tulungagung, Nganjuk",Jawa
+DK,Bali,Bali & Nusa Tenggara
+DR,"Lombok, Mataram",Bali & Nusa Tenggara
+EA,Sumbawa,Bali & Nusa Tenggara
+DH,"Timor, Kupang",Bali & Nusa Tenggara
+EB,Flores,Bali & Nusa Tenggara
+ED,Sumba,Bali & Nusa Tenggara
+KB,Kalimantan Barat,Kalimantan
+DA,Kalimantan Selatan,Kalimantan
+KH,Kalimantan Tengah,Kalimantan
+KT,Kalimantan Timur,Kalimantan
+KU,Kalimantan Utara,Kalimantan
+DB,Sulawesi Utara (Manado),Sulawesi
+DL,"Sangihe, Talaud",Sulawesi
+DM,Gorontalo,Sulawesi
+DN,Sulawesi Tengah (Palu),Sulawesi
+DT,Sulawesi Tenggara,Sulawesi
+DD,Sulawesi Selatan (Makassar),Sulawesi
+DP,Sulawesi Selatan (Parepare),Sulawesi
+DW,Sulawesi Selatan (Bone),Sulawesi
+DC,Sulawesi Barat,Sulawesi
+DE,Maluku,Maluku & Papua
+DG,Maluku Utara,Maluku & Papua
+PA,Papua,Maluku & Papua
+PB,Papua Barat,Maluku & Papua
